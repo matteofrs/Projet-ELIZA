@@ -1,0 +1,6 @@
+services:
+  frontend:
+    image: container-website-merry:latest  
+    container_name: conteneur-merry
+    ports:
+      - "3000:3000"
